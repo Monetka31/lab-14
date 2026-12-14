@@ -1,0 +1,5 @@
+ClickHouse отвечает: версия 26.5.1.1 (http://127.0.0.1:58123)
+проверочный запрос SELECT 1 + 1 вернул 2
+таблица events: движок MergeTree, ключ раздела «toYYYYMM(occurred_at)», порядок «toDate(occurred_at), type, id», строк: 0
+тестовая вставка: 2 строки, прочитано 2
+ClickHouse готов к работе.
